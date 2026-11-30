@@ -1,0 +1,5 @@
+From "Foore Sounds for ACF & simfphys" by Foore (Steam workshop 1198287802), sound/fooresounds/:
+  ls7/        enginesounds/v8/ls7idle.wav, ls7_3000rpm.wav, ls7_5000rpm.wav, ls7_6000rpm.wav, ls7_7000rpm.wav
+  backfires/  backfires/rally_backfire1..18.wav
+Converted to mono 16-bit WAV (Starfall's 3D BASS sounds must be mono); otherwise unchanged.
+Used by gj vehicles/apple_car (engine loops crossfaded by rpm, backfires on lift-off / upshift / overrun).
