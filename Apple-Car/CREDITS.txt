@@ -1,0 +1,3 @@
+applecar.obj: "Lowly Worm apple helicopter DUPLO" by LowlyWorm on Thingiverse (https://www.thingiverse.com/thing:6889893),
+licensed under Creative Commons Attribution - Share Alike. Converted from the STL parts and rescaled; the DUPLO-style wheels
+and base were added. This model file is shared under the same CC BY-SA licence.
