@@ -1,6 +1,6 @@
-# Cigarette machine chip: where the cigarette sits on each stock GMod playermodel. Made by CigPositions.java (Gmod shit/Cigarette exporter).
-# parent: what the chip's hidden holder hangs on (the mouth attachment, else the head bone). x y z pitch yaw roll: the
-# cigarette's centre and angles in the parent's frame (its +x points to the lit end). Models not listed use the chip's default.
+# Cigarette machine chip: where the cigarette sits on each stock GMod playermodel (and the earthworm). Made by CigPositions.java (Gmod shit/Cigarette exporter).
+# parent: what the cigarette hangs on: mouth = the chip's hidden holder on the mouth attachment, else a bone of the playermodel.
+# x y z pitch yaw roll: the cigarette's centre and angles in the parent's frame (its +x points to the lit end). Models not listed use the chip's default.
 model,parent,x,y,z,pitch,yaw,roll
 models/player/alyx.mdl,mouth,1.152,-1.054,0,0,-13,0
 models/player/breen.mdl,mouth,0.147,-1.218,-0.36,0,-13,0
@@ -88,3 +88,4 @@ models/player/urban.mdl,mouth,1.09,-1.04,0,0,-13,0
 models/player/p2_chell.mdl,mouth,0.986,-1.016,0,0,-13,0
 models/player/dod_german.mdl,mouth,0.836,-0.981,0,0,-13,0
 models/player/dod_american.mdl,mouth,0.91,-0.998,0,0,-13,0
+models/player/bbud/earthworm.mdl,ValveBiped.forward,18.305,-1.293,-7.497,-3.38,-13.02,0.78
