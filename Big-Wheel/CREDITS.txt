@@ -1,0 +1,4 @@
+bigwheel.obj + bigwheel_big_wheel001.jpg: the Big Wheel tricycle prop (models/props_urban/big_wheel001.mdl) from
+Left 4 Dead 2 by Valve. Converted for the Big Wheel Starfall chip by the Universal exporter (recipes\big_wheel.txt):
+scaled 1.5x and split into body / fork / front wheel / one shared back wheel. The sounds the chip plays are the
+Stupid Chud Car's (Baby-Car/sounds).
