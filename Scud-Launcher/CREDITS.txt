@@ -1,0 +1,6 @@
+scud.obj + scud_scd_*.jpg: the "9P117 Scud launcher with R-17 missile" model (MAZ-543 8x8 with an R-17 missile),
+a Sketchfab download (9p117-scud-launcher-with-r-17-missile.zip). The download names no author or licence; please
+credit the Sketchfab author here. Converted for the Scud Launcher Starfall chip by the Universal exporter
+(recipes\scud_launcher.txt): bolts and other small detail meshes left out, decimated from 144.8k to 11.2k triangles,
+one wheel kept for all eight, textures cut from 4096 to 1024. The erector's movements in the chip are the model's own
+animation, sampled.
