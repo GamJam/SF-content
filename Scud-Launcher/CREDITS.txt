@@ -1,6 +1,7 @@
-scud_v3.obj (+ the older scud_v2.obj and scud.obj) + scud_scd_*.jpg: the "9P117 Scud launcher with R-17 missile" model (MAZ-543 8x8
+scud_v4.obj (+ the older scud_v3.obj, scud_v2.obj and scud.obj) + scud_scd_*.jpg: the "9P117 Scud launcher with R-17 missile" model (MAZ-543 8x8
 with an R-17 missile), a Sketchfab download (9p117-scud-launcher-with-r-17-missile.zip). The download names no author
 or licence; please credit the Sketchfab author here. Converted for the Scud Launcher Starfall chip by the Universal
-exporter (recipes\scud_launcher.txt): bolts and other small detail meshes left out (except the cab's: scud_scd_d.jpg), decimated from 144.8k to
-35.3k triangles (scud_v2.obj: 16.7k, scud.obj: 11.2k), one wheel kept for all eight, textures cut from 4096 to 1024. The
+exporter (recipes\scud_launcher.txt): the wheels' and moving parts' detail meshes left out (the body's and cab's are in:
+scud_scd_d.jpg), 67k of the 144.8k triangles, nothing decimated (scud_v3.obj: 35.3k, scud_v2.obj: 16.7k, scud.obj:
+11.2k), one wheel kept for all eight, textures cut from 4096 to 1024. The
 erector's movements in the chip are the model's own animation, sampled.
