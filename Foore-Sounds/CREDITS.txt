@@ -3,3 +3,8 @@ From "Foore Sounds for ACF & simfphys" by Foore (Steam workshop 1198287802), sou
   backfires/  backfires/rally_backfire1..18.wav
 Converted to mono 16-bit WAV (Starfall's 3D BASS sounds must be mono); otherwise unchanged.
 Used by gj vehicles/apple_car (engine loops crossfaded by rpm, backfires on lift-off / upshift / overrun).
+
+From "Foore Sounds: VOL II" by Foore (Steam workshop 1407772591), sound/fooresoundsv2/:
+  horns/      horns/hellatwintrumpet.wav as hellatwintrumpet_hold.wav: mono, its steady part drawn out so that the horn can be held
+              (loop points 29035 and 138824; made with Gmod shit\RTBR APC tests\HornLoop.js)
+Used by gj vehicles/rtbr_apc (horn).
