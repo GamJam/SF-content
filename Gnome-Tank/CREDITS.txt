@@ -9,3 +9,6 @@ gnome_tank.obj is the first version (12 parts, plain wheels).
 
 gnome_music_loop.wav: "gnome music.mp3" (tagged "gnom" by "gnoming"), supplied by GamJam. Mixed to mono and joined end to start
 so that it loops (Gnome Tank tests\loop_music.js). All credit goes to whoever made it.
+
+gnome_horn.wav: "im-a-gnome-meme-sound-effect-woo.mp3", supplied by GamJam. The silence in front cut off, and made louder (Gnome
+Tank tests\horn_sound.js). All credit goes to whoever made it.
