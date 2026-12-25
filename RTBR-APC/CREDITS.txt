@@ -1,0 +1,4 @@
+rtbr_apc.obj + rtbr_apc_hull.jpg + rtbr_apc_wheel.jpg: the twin-gun APC (models/apc_turret01_npc.mdl) from the Half-Life 2
+mod "Raising the Bar: Redux", made by the Raising the Bar: Redux team. All credit for the model and its textures goes
+to them. Converted for the RTBR Twin-Gun APC Starfall chip by the Universal exporter (recipes\rtbr_apc.txt): nothing
+decimated, the hatch lid split off so it can swing, one wheel kept for all four, textures cut from 2048 to 1024.
