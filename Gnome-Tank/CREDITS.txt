@@ -1,0 +1,6 @@
+gnome_tank.obj + gnome_body.png + gnome_tracks.png + gnome_song.wav + gnome_shot.wav: the tank and its sounds from the
+workshop addon "[Simfphys] Green Wizard Gnome Tank" (3314035157). All credit goes to its author, and to the authors of the
+R-1 tank model, the gnome costume and the song it is made of. Converted for the Gnome Tank Starfall chip by the Universal
+exporter (recipes\gnome_tank.txt) and Gnome Tank tests\build_model.sh: nothing decimated, split into 12 moving parts, the
+costume's flat colours set by the chip, the tank's picture cut to 512, the track's tile repeated 8 x 8 in one picture, the
+sounds turned to mono (the song at half its sample rate).
