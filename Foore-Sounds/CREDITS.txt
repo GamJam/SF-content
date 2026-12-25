@@ -7,4 +7,4 @@ Used by gj vehicles/apple_car (engine loops crossfaded by rpm, backfires on lift
 From "Foore Sounds: VOL II" by Foore (Steam workshop 1407772591), sound/fooresoundsv2/:
   horns/      horns/hellatwintrumpet.wav as hellatwintrumpet_hold.wav: mono, its steady part drawn out so that the horn can be held
               (loop points 29035 and 138824; made with Gmod shit\RTBR APC tests\HornLoop.js)
-Used by gj vehicles/rtbr_apc (horn).
+Not used by any chip right now (it was made for gj vehicles/rtbr_apc, which has a deeper horn).
