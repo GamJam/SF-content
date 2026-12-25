@@ -1,6 +1,11 @@
-gnome_tank.obj + gnome_body.png + gnome_tracks.png + gnome_song.wav + gnome_shot.wav: the tank and its sounds from the
-workshop addon "[Simfphys] Green Wizard Gnome Tank" (3314035157). All credit goes to its author, and to the authors of the
-R-1 tank model, the gnome costume and the song it is made of. Converted for the Gnome Tank Starfall chip by the Universal
-exporter (recipes\gnome_tank.txt) and Gnome Tank tests\build_model.sh: nothing decimated, split into 12 moving parts, the
-costume's flat colours set by the chip, the tank's picture cut to 512, the track's tile repeated 8 x 8 in one picture, the
+gnome_tank_v2.obj, gnome_tank.obj, gnome_body.png, gnome_tracks.png, gnome_song.wav, gnome_shot.wav: the tank and its sounds
+from the workshop addon "[Simfphys] Green Wizard Gnome Tank" (3314035157). All credit goes to its author, and to the authors
+of the R-1 tank model, the gnome costume and the song it is made of. Converted for the Gnome Tank Starfall chip by the
+Universal exporter (recipes\gnome_tank.txt) and Gnome Tank tests\build_model.sh: nothing decimated, split into moving parts,
+the costume's flat colours set by the chip, the tank's picture cut to 512, the track's tile repeated 8 x 8 in one picture, the
 sounds turned to mono (the song at half its sample rate).
+The chip uses gnome_tank_v2.obj: 13 parts, with dark holes added to the wheels and rollers so that they can be seen turning.
+gnome_tank.obj is the first version (12 parts, plain wheels).
+
+gnome_music_loop.wav: "gnome music.mp3" (tagged "gnom" by "gnoming"), supplied by GamJam. Mixed to mono and joined end to start
+so that it loops (Gnome Tank tests\loop_music.js). All credit goes to whoever made it.
